@@ -1,0 +1,113 @@
+body {
+  background-color: #faf6ee;
+  color: #222222;
+  font-family: "Noto Sans", sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.site-header {
+  width: 960px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+.site-name {
+  margin: 0 0 8px 0;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.site-nav a {
+  color: #222222;
+  margin-right: 16px;
+  text-decoration: none;
+}
+
+.page-main {
+  width: 960px;
+  margin: 0 auto;
+  padding: 0 16px 40px 16px;
+}
+
+.intro {
+  padding: 24px 0 32px 0;
+}
+
+.intro-title {
+  margin: 0 0 12px 0;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.intro-text {
+  margin: 0;
+}
+
+.section-title {
+  margin: 0 0 16px 0;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #e6dfd1;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.product-image {
+  width: 280px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.product-name {
+  margin: 12px 0 6px 0;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.product-desc {
+  margin: 0 0 8px 0;
+}
+
+.price-old {
+  margin: 0 0 4px 0;
+  color: #666666;
+  text-decoration: line-through;
+}
+
+.price {
+  margin: 0;
+  font-weight: 700;
+}
+
+.reasons,
+.contact {
+  margin-bottom: 32px;
+}
+
+.reason-list {
+  margin: 8px 0 0 0;
+  padding-left: 20px;
+}
+
+.contact-info,
+.footer-note {
+  margin: 0;
+}
+
+.site-footer {
+  width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 40px 16px;
+  border-top: 1px solid #dcd5c7;
+}
